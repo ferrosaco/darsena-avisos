@@ -169,6 +169,21 @@
       "cities": ["coruna"]
     },
     {
+      "id": "udc-seleccion-feminina-4",
+      "message": "Servicio especial tras finalizar el partido de la Selección Femenina de Fútbol.",
+      "messages": {
+        "es": "Servicio especial tras finalizar el partido de la Selección Femenina de Fútbol.",
+        "gl": "Servizo especial tras rematar o partido da Selección Feminina de Fútbol.",
+        "en": "Special service after the Women's National Football Team match ends."
+      },
+      "url": "https://x.com/tranviascoruna/status/2128871375540470256",
+      "until": "2026-12-05T02:00:00+01:00",
+      "lineIds": [2450, 2451],
+      "stopIds": [],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
       "id": "renfe-carretera-noviembre",
       "message": "Entre el 5 y el 12 de noviembre el servicio de Renfe se prestará por carretera.",
       "messages": {
