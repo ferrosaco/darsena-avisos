@@ -169,6 +169,20 @@
       "cities": ["coruna"]
     },
     {
+      "id": "udc-basquet-martes-8",
+      "message": "Línea UDC reforzada desde las 15:00 y tras finalizar el encuentro del Básquet Coruña.",
+      "messages": {
+        "es": "Línea UDC reforzada desde las 15:00 y tras finalizar el encuentro del Básquet Coruña.",
+        "gl": "Liña UDC reforzada desde as 15:00 e tras finalizar o encontro do Básquet Coruña.",
+        "en": "UDC line reinforced from 15:00 and after the Básquet Coruña game ends."
+      },
+      "url": "https://x.com/tranviascoruna/status/2129168919340478922",
+      "from": "2026-12-08T00:00:00+01:00",
+      "until": "2026-12-09T00:00:00+01:00",
+      "lineIds": [2450, 2451],
+      "stopIds": []
+    },
+    {
       "id": "udc-seleccion-feminina-4",
       "message": "Servicio especial tras finalizar el partido de la Selección Femenina de Fútbol.",
       "messages": {
