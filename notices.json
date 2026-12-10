@@ -391,6 +391,20 @@
       "stopIds": [20193, 3230, 5530],
       "city": "vigo",
       "cities": ["vigo"]
+    },
+    {
+      "id": "matogrande-asfaltado",
+      "message": "Parada fuera de servicio por asfaltado.",
+      "messages": {
+        "es": "Parada fuera de servicio por asfaltado.",
+        "gl": "Parada fóra de servizo por asfaltado.",
+        "en": "Stop out of service due to resurfacing."
+      },
+      "until": "2026-12-12T00:00:00+01:00",
+      "lineIds": [],
+      "stopIds": [379, 557],
+      "city": "coruna",
+      "cities": ["coruna"]
     }
   ]
 }
