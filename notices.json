@@ -13,6 +13,19 @@
   },
   "alerts": [
     {
+      "id": "santiago-rede-urbana-15",
+      "message": "El día 15 cambia la red de autobús urbano. Dársena se actualizará para dar soporte a este cambio tan pronto como sea posible.",
+      "messages": {
+        "es": "El día 15 cambia la red de autobús urbano. Dársena se actualizará para dar soporte a este cambio tan pronto como sea posible.",
+        "gl": "O día 15 cambia a rede de autobús urbano. Dársena actualizarase para dar soporte a este cambio tan pronto como sexa posible.",
+        "en": "On the 15th the urban bus network changes. Dársena will be updated to support this change as soon as possible."
+      },
+      "url": "https://stela.gal",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
       "id": "bicicoruna-reserva-1-9-diciembre",
       "message": "Hasta el 9 de diciembre no será posible reservar bicicletas.",
       "messages": {
