@@ -1,12 +1,12 @@
 {
   "ios": {
-    "minimumVersion": "1.7.1",
+    "minimumVersion": "2.0.1",
     "requiredVersion": "1.5.1",
     "required": false,
     "storeUrl": "https://apps.apple.com/app/id6812350715"
   },
   "android": {
-    "minimumVersion": "1.7.1",
+    "minimumVersion": "2.0.1",
     "requiredVersion": "1.5.1",
     "required": false,
     "storeUrl": "https://play.google.com/store/apps/details?id=com.pauta.darsena"
@@ -14,13 +14,13 @@
   "alerts": [
     {
       "id": "santiago-rede-urbana-15",
-      "message": "El día 15 cambia la red de autobús urbano. Dársena se actualizará para dar soporte a este cambio tan pronto como sea posible.",
+      "message": "Si el bus urbano no funciona, ¡actualiza la app!",
       "messages": {
-        "es": "El día 15 cambia la red de autobús urbano. Dársena se actualizará para dar soporte a este cambio tan pronto como sea posible.",
-        "gl": "O día 15 cambia a rede de autobús urbano. Dársena actualizarase para dar soporte a este cambio tan pronto como sexa posible.",
-        "en": "On the 15th the urban bus network changes. Dársena will be updated to support this change as soon as possible."
+        "es": "Si el bus urbano no funciona, ¡actualiza la app!",
+        "gl": "Se o bus urbano non funciona, actualiza a app!",
+        "en": "If the urban bus isn't working, update the app!"
       },
-      "url": "https://stela.gal",
+      "until": "2026-12-17T00:00:00+01:00",
       "modes": ["bus"],
       "city": "santiago",
       "cities": ["santiago"]
