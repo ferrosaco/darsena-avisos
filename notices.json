@@ -14,10 +14,10 @@
   "alerts": [
     {
       "id": "santiago-rede-urbana-15",
-      "message": "Si el bus urbano no funciona, ¡actualiza la app!",
+      "message": "Si el bus no funciona, ¡actualiza la app!",
       "messages": {
-        "es": "Si el bus urbano no funciona, ¡actualiza la app!",
-        "gl": "Se o bus urbano non funciona, actualiza a app!",
+        "es": "Si el bus no funciona, ¡actualiza la app!",
+        "gl": "Se o bus non vai, actualiza a app!",
         "en": "If the urban bus isn't working, update the app!"
       },
       "until": "2026-12-17T00:00:00+01:00",
