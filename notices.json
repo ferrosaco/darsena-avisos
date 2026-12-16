@@ -14,11 +14,11 @@
   "alerts": [
     {
       "id": "santiago-rede-urbana-15",
-      "message": "STELA no responde. Estamos trabajando en una corrección.",
+      "message": "La red de bus puede experimentar problemas.",
       "messages": {
-        "es": "STELA no responde. Estamos trabajando en una corrección.",
-        "gl": "STELA non responde. Estamos traballando nunha corrección.",
-        "en": "STELA is not responding. We are working on a fix."
+        "es": "La red de bus puede experimentar problemas.",
+        "gl": "A rede de bus pode experimentar problemas.",
+        "en": "The bus network may experience problems."
       },
       "until": "2026-12-17T00:00:00+01:00",
       "modes": ["bus"],
