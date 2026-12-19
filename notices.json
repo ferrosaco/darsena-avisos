@@ -13,6 +13,18 @@
   },
   "alerts": [
     {
+      "id": "alerta-laranxa-borrasca-19-diciembre",
+      "message": "Alerta naranja por borrasca. Puede haber afectaciones. Limita los desplazamientos.",
+      "messages": {
+        "es": "Alerta naranja por borrasca. Puede haber afectaciones. Limita los desplazamientos.",
+        "gl": "Alerta laranxa por borrasca. Pode haber afectacións. Limita os desprazamentos.",
+        "en": "Orange storm alert. There may be disruptions. Limit travel."
+      },
+      "until": "2026-12-19T22:30:00+01:00",
+      "modes": ["bus", "bike", "taxi", "train", "tmg"],
+      "cities": ["coruna", "ferrol"]
+    },
+    {
       "id": "santiago-rede-urbana-15",
       "message": "Si el bus no funciona, ¡actualiza la app!",
       "messages": {
