@@ -13,6 +13,31 @@
   },
   "alerts": [
     {
+      "id": "alerta-vermella-costeira-20-diciembre",
+      "message": "Alerta roja por fenómenos costeros.",
+      "messages": {
+        "es": "Alerta roja por fenómenos costeros.",
+        "gl": "Alerta vermella por fenómenos costeiros.",
+        "en": "Red alert for coastal phenomena."
+      },
+      "until": "2026-12-20T16:00:00+01:00",
+      "modes": ["bus", "bike", "taxi", "train", "tmg"],
+      "cities": ["coruna", "ferrol"]
+    },
+    {
+      "id": "alerta-laranxa-costeira-20-diciembre",
+      "message": "Alerta naranja por fenómenos costeros.",
+      "messages": {
+        "es": "Alerta naranja por fenómenos costeros.",
+        "gl": "Alerta laranxa por fenómenos costeiros.",
+        "en": "Orange alert for coastal phenomena."
+      },
+      "from": "2026-12-20T16:00:00+01:00",
+      "until": "2026-12-21T00:00:00+01:00",
+      "modes": ["bus", "bike", "taxi", "train", "tmg"],
+      "cities": ["coruna", "ferrol"]
+    },
+    {
       "id": "alerta-laranxa-borrasca-19-diciembre",
       "message": "Alerta naranja por borrasca. Puede haber afectaciones. Limita los desplazamientos.",
       "messages": {
