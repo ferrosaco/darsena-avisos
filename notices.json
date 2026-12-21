@@ -13,6 +13,20 @@
   },
   "alerts": [
     {
+      "id": "santiago-garcia-lorca-obras",
+      "message": "Parada anulada por obras en García Lorca. Consulta las paradas alternativas.",
+      "messages": {
+        "es": "Parada anulada por obras en García Lorca. Consulta las paradas alternativas.",
+        "gl": "Parada anulada por obras en García Lorca. Consulta as paradas alternativas.",
+        "en": "Stop out of service due to works on García Lorca. Check the alternative stops."
+      },
+      "url": "https://tussa.gal/gl/node/2281",
+      "lineIds": [],
+      "stopIds": [238, 239, 237, 240, 60, 61],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
       "id": "alerta-vermella-costeira-20-diciembre",
       "message": "Alerta roja por fenómenos costeros.",
       "messages": {
