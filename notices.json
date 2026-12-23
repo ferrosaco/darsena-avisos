@@ -13,6 +13,21 @@
   },
   "alerts": [
     {
+      "id": "prueba-adormideras-mercado-23-diciembre",
+      "message": "prueba-ignorar",
+      "messages": {
+        "es": "prueba-ignorar",
+        "gl": "prueba-ignorar",
+        "en": "prueba-ignorar"
+      },
+      "url": "https://google.es",
+      "until": "2026-12-23T11:00:00+01:00",
+      "lineIds": [],
+      "stopIds": [151],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
       "id": "vigo-horario-especial-25-diciembre",
       "message": "Hoy el servicio de autobús funcionará en horario especial.",
       "messages": {
