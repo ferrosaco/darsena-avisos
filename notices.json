@@ -13,6 +13,66 @@
   },
   "alerts": [
     {
+      "id": "santiago-horario-especial-24-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://drive.google.com/file/d/1NK28gGudE3jngmcmyngcdVtVGL0I03Ff/view",
+      "from": "2026-12-24T00:00:00+01:00",
+      "until": "2026-12-25T00:00:00+01:00",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
+      "id": "santiago-horario-especial-25-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://drive.google.com/file/d/1NK28gGudE3jngmcmyngcdVtVGL0I03Ff/view",
+      "from": "2026-12-25T00:00:00+01:00",
+      "until": "2026-12-26T00:00:00+01:00",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
+      "id": "santiago-horario-especial-31-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://drive.google.com/file/d/1NK28gGudE3jngmcmyngcdVtVGL0I03Ff/view",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2027-01-01T00:00:00+01:00",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
+      "id": "santiago-horario-especial-1-enero",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://drive.google.com/file/d/1NK28gGudE3jngmcmyngcdVtVGL0I03Ff/view",
+      "from": "2027-01-01T00:00:00+01:00",
+      "until": "2027-01-02T00:00:00+01:00",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
       "id": "santiago-garcia-lorca-obras",
       "message": "Parada anulada por obras en García Lorca. Consulta las paradas alternativas.",
       "messages": {
