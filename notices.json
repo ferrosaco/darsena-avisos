@@ -13,6 +13,51 @@
   },
   "alerts": [
     {
+      "id": "coruna-horario-especial-24-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://tranviascoruna.com/horarios-de-salida-y-retirada-en-fechas-navidenas/",
+      "from": "2026-12-24T08:45:00+01:00",
+      "until": "2026-12-24T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "coruna-tmg-horario-especial-24-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://arriva.es/es/galicia/actualidad/aviso/horarios-especiales-de-navidad-2026-actualizacion-del-dia-22-de-diciembre",
+      "from": "2026-12-24T08:45:00+01:00",
+      "until": "2026-12-24T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "ferrol-horario-especial-24-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://x.com/Ferrolbus/status/2135328331188904361",
+      "from": "2026-12-24T08:45:00+01:00",
+      "until": "2026-12-24T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "ferrol",
+      "cities": ["ferrol"]
+    },
+    {
       "id": "prueba-adormideras-mercado-23-diciembre",
       "message": "prueba-ignorar",
       "messages": {
