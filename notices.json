@@ -13,11 +13,146 @@
   },
   "alerts": [
     {
+      "id": "coruna-horario-especial-25-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://tranviascoruna.com/horarios-de-salida-y-retirada-en-fechas-navidenas/",
+      "from": "2026-12-25T00:00:00+01:00",
+      "until": "2026-12-25T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "coruna-tmg-horario-especial-25-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://arriva.es/es/galicia/actualidad/aviso/horarios-especiales-de-navidad-2026-actualizacion-del-dia-22-de-diciembre",
+      "from": "2026-12-25T00:00:00+01:00",
+      "until": "2026-12-25T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "ferrol-horario-especial-25-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://x.com/Ferrolbus/status/2135328331188904361",
+      "from": "2026-12-25T00:00:00+01:00",
+      "until": "2026-12-25T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "ferrol",
+      "cities": ["ferrol"]
+    },
+    {
+      "id": "coruna-horario-especial-31-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://tranviascoruna.com/horarios-de-salida-y-retirada-en-fechas-navidenas/",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2026-12-31T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "coruna-tmg-horario-especial-31-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://arriva.es/es/galicia/actualidad/aviso/horarios-especiales-de-navidad-2026-actualizacion-del-dia-22-de-diciembre",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2026-12-31T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "ferrol-horario-especial-31-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://x.com/Ferrolbus/status/2135328331188904361",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2026-12-31T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "ferrol",
+      "cities": ["ferrol"]
+    },
+    {
+      "id": "coruna-horario-especial-1-enero",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://tranviascoruna.com/horarios-de-salida-y-retirada-en-fechas-navidenas/",
+      "from": "2027-01-01T00:00:00+01:00",
+      "until": "2027-01-01T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "coruna-tmg-horario-especial-1-enero",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://arriva.es/es/galicia/actualidad/aviso/horarios-especiales-de-navidad-2026-actualizacion-del-dia-22-de-diciembre",
+      "from": "2027-01-01T00:00:00+01:00",
+      "until": "2027-01-01T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "ferrol-horario-especial-1-enero",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://x.com/Ferrolbus/status/2135328331188904361",
+      "from": "2027-01-01T00:00:00+01:00",
+      "until": "2027-01-01T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "ferrol",
+      "cities": ["ferrol"]
+    },
+    {
       "id": "coruna-horario-especial-24-diciembre",
       "message": "Hoy el servicio de autobús funcionará en horario especial.",
       "messages": {
         "es": "Hoy el servicio de autobús funcionará en horario especial.",
-        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
         "en": "Today the bus service will run on a special timetable."
       },
       "url": "https://tranviascoruna.com/horarios-de-salida-y-retirada-en-fechas-navidenas/",
@@ -32,7 +167,7 @@
       "message": "Hoy el servicio de autobús funcionará en horario especial.",
       "messages": {
         "es": "Hoy el servicio de autobús funcionará en horario especial.",
-        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
         "en": "Today the bus service will run on a special timetable."
       },
       "url": "https://arriva.es/es/galicia/actualidad/aviso/horarios-especiales-de-navidad-2026-actualizacion-del-dia-22-de-diciembre",
@@ -47,7 +182,7 @@
       "message": "Hoy el servicio de autobús funcionará en horario especial.",
       "messages": {
         "es": "Hoy el servicio de autobús funcionará en horario especial.",
-        "gl": "Hoxe servizo de autobús operará nun horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
         "en": "Today the bus service will run on a special timetable."
       },
       "url": "https://x.com/Ferrolbus/status/2135328331188904361",
