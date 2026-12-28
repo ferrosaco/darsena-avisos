@@ -13,6 +13,52 @@
   },
   "alerts": [
     {
+      "id": "vigo-u1-u2-vacacions-nadal",
+      "message": "Hasta el 8 de enero no hay servicio en esta línea por las vacaciones de Navidad.",
+      "messages": {
+        "es": "Hasta el 8 de enero no hay servicio en esta línea por las vacaciones de Navidad.",
+        "gl": "Ata o 8 de xaneiro non hai servizo nesta liña polas vacacións de Nadal.",
+        "en": "Until 8 January there is no service on this line due to the Christmas holidays."
+      },
+      "url": "https://axenda-files.vigo.org/media/4086/160VACACIONSNADALUNIVERSIDADE_GAL__es.pdf",
+      "from": "2026-12-28T18:00:00+01:00",
+      "until": "2027-01-08T23:59:00+01:00",
+      "lineIds": [180, 185],
+      "stopIds": [],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
+      "id": "vigo-horario-especial-31-diciembre",
+      "message": "Hoy el servicio de autobús funcionará en horario especial.",
+      "messages": {
+        "es": "Hoy el servicio de autobús funcionará en horario especial.",
+        "gl": "Hoxe o servizo de autobús operará nun horario especial.",
+        "en": "Today the bus service will run on a special timetable."
+      },
+      "url": "https://axenda-files.vigo.org/media/4091/162RETIRADAS24-12_31-12v1_GAL__es.pdf",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2026-12-31T23:59:00+01:00",
+      "modes": ["bus"],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
+      "id": "vigo-bagunda-obras",
+      "message": "Desvío y paradas anuladas por obras en la zona de A Bagunda.",
+      "messages": {
+        "es": "Desvío y paradas anuladas por obras en la zona de A Bagunda.",
+        "gl": "Desvío e paradas anuladas por obras na zona da Bagunda.",
+        "en": "Diversion and stops out of service due to works in the Bagunda area."
+      },
+      "url": "https://axenda-files.vigo.org/media/4047/155CORTETRAFICOZONABAGUNDA_GAL_V1_es.pdf",
+      "from": "2026-12-28T18:00:00+01:00",
+      "lineIds": [45, 145],
+      "stopIds": [3070, 140, 14376],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
       "id": "vigo-nocturno-31-diciembre",
       "message": "En la noche del 31 de diciembre se reforzará el servicio nocturno.",
       "messages": {
@@ -312,8 +358,7 @@
       "url": "https://axenda-files.vigo.org/media/4093/164HORARIOSESPECIAIS25-12-2026e01-01-2027_GAL__es.pdf",
       "from": "2027-01-01T00:00:00+01:00",
       "until": "2027-01-02T00:00:00+01:00",
-      "lineIds": [1, 20, 25, 30, 31, 70, 75, 120, 125, 140],
-      "stopIds": [],
+      "modes": ["bus"],
       "city": "vigo",
       "cities": ["vigo"]
     },
