@@ -13,6 +13,36 @@
   },
   "alerts": [
     {
+      "id": "vigo-l16-pablo-iglesias",
+      "message": "Desvío en dirección Guixar y paradas anuladas por obras en Pablo Iglesias.",
+      "messages": {
+        "es": "Desvío en dirección Guixar y paradas anuladas por obras en Pablo Iglesias.",
+        "gl": "Desvío en dirección Guixar e paradas anuladas por obras en Pablo Iglesias.",
+        "en": "Diversion towards Guixar and stops out of service due to works on Pablo Iglesias."
+      },
+      "url": "https://axenda-files.vigo.org/media/4039/153REAPERTURAPARCIALTRAFICOPABLOIGLESIAS_GAL__es.pdf",
+      "from": "2026-12-29T10:30:00+01:00",
+      "lineIds": [120],
+      "stopIds": [],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
+      "id": "vigo-l11-l12a-cesareo-vazquez",
+      "message": "Desvío y paradas anuladas por obras en Cesáreo Vázquez.",
+      "messages": {
+        "es": "Desvío y paradas anuladas por obras en Cesáreo Vázquez.",
+        "gl": "Desvío e paradas anuladas por obras en Cesáreo Vázquez.",
+        "en": "Diversion and stops out of service due to works on Cesáreo Vázquez."
+      },
+      "url": "https://axenda-files.vigo.org/media/3776/102CORTETRAFICOCESAREOVAZQUEZ_GAL__es.pdf",
+      "from": "2026-12-29T10:30:00+01:00",
+      "lineIds": [75, 80],
+      "stopIds": [],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
       "id": "vigo-u1-u2-vacacions-nadal",
       "message": "Hasta el 8 de enero no hay servicio en esta línea por las vacaciones de Navidad.",
       "messages": {
