@@ -13,6 +13,36 @@
   },
   "alerts": [
     {
+      "id": "coruna-tmg-alsa-horario-especial-31-diciembre",
+      "message": "Hoy Alsa Cal Pita operará en un horario especial.",
+      "messages": {
+        "es": "Hoy Alsa Cal Pita operará en un horario especial.",
+        "gl": "Hoxe Alsa Cal Pita operará nun horario especial.",
+        "en": "Today Alsa Cal Pita will run on a special timetable."
+      },
+      "url": "https://x.com/Alsa_CalPita/status/2137904559284494724",
+      "from": "2026-12-31T00:00:00+01:00",
+      "until": "2026-12-31T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
+      "id": "coruna-tmg-alsa-horario-especial-1-enero",
+      "message": "Hoy Alsa Cal Pita operará en un horario especial.",
+      "messages": {
+        "es": "Hoy Alsa Cal Pita operará en un horario especial.",
+        "gl": "Hoxe Alsa Cal Pita operará nun horario especial.",
+        "en": "Today Alsa Cal Pita will run on a special timetable."
+      },
+      "url": "https://x.com/Alsa_CalPita/status/2137904559284494724",
+      "from": "2027-01-01T00:00:00+01:00",
+      "until": "2027-01-01T23:59:00+01:00",
+      "modes": ["tmg"],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
       "id": "vigo-l16-pablo-iglesias",
       "message": "Desvío en dirección Guixar y paradas anuladas por obras en Pablo Iglesias.",
       "messages": {
