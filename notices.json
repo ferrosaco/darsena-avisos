@@ -13,6 +13,21 @@
   },
   "alerts": [
     {
+      "id": "santiago-cabalgata-reis-5-enero",
+      "message": "El 5 de enero, la Cabalgata de Reyes provocará desvíos y retrasos en el autobús.",
+      "messages": {
+        "es": "El 5 de enero, la Cabalgata de Reyes provocará desvíos y retrasos en el autobús.",
+        "gl": "O 5 de xaneiro, a Cabalgata de Reis provocará desvíos e atrasos no autobús.",
+        "en": "On 5 January, the Three Kings Parade will cause bus diversions and delays."
+      },
+      "url": "https://santiagodecompostela.gal/gl/avisos/cambios-no-trafico-por-mor-da-cabalgata-de-reis-0",
+      "from": "2027-01-05T15:00:00+01:00",
+      "until": "2027-01-05T20:00:00+01:00",
+      "modes": ["bus"],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
       "id": "coruna-bus-425-plaza-espana-30-diciembre",
       "message": "Bus 425 detenido en Pza. España por emergencia médica.",
       "messages": {
