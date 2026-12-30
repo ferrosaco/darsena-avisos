@@ -13,6 +13,22 @@
   },
   "alerts": [
     {
+      "id": "coruna-linea-11-costa-da-union-30-diciembre",
+      "message": "Línea 11 desviada por el corte de la calle Costa da Unión.",
+      "messages": {
+        "es": "Línea 11 desviada por el corte de la calle Costa da Unión.",
+        "gl": "Liña 11 desviada polo corte da rúa Costa da Unión.",
+        "en": "Line 11 diverted due to the closure of Costa da Unión street."
+      },
+      "url": "https://x.com/EloyTP/status/2138203084962636263",
+      "from": "2026-12-30T10:15:00+01:00",
+      "until": "2026-12-30T14:00:00+01:00",
+      "lineIds": [1100],
+      "stopIds": [],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
       "id": "santiago-san-silvestre-31-diciembre",
       "message": "El 31 de diciembre, de 17:00 a 19:00, la San Silvestre modifica el recorrido de esta línea.",
       "messages": {
