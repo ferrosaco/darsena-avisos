@@ -13,6 +13,38 @@
   },
   "alerts": [
     {
+      "id": "santiago-san-silvestre-31-diciembre",
+      "message": "El 31 de diciembre, de 17:00 a 19:00, la San Silvestre modifica el recorrido de esta línea.",
+      "messages": {
+        "es": "El 31 de diciembre, de 17:00 a 19:00, la San Silvestre modifica el recorrido de esta línea.",
+        "gl": "O 31 de decembro, de 17:00 a 19:00, a San Silvestre modifica o percorrido desta liña.",
+        "en": "On 31 December, from 17:00 to 19:00, the San Silvestre race changes this line's route."
+      },
+      "url": "https://bus.stela.gal/horarios-especiais-e-desvios-no-bus-urbano-en-fin-de-ano-e-ano-novo/",
+      "from": "2026-12-31T15:30:00+01:00",
+      "until": "2026-12-31T19:00:00+01:00",
+      "lineIds": [1, 3, 4, 5, 6, 7, 8, 9, 10, 21, 22, 23, 24, 25, 26],
+      "stopIds": [],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
+      "id": "santiago-lanzadeira-fontes-do-sar-2-enero",
+      "message": "El 2 de enero habrá un servicio lanzadera a Fontes do Sar desde las 17:00.",
+      "messages": {
+        "es": "El 2 de enero habrá un servicio lanzadera a Fontes do Sar desde las 17:00.",
+        "gl": "O 2 de xaneiro haberá un servizo lanzadeira a Fontes do Sar desde as 17:00.",
+        "en": "On 2 January there will be a shuttle service to Fontes do Sar from 17:00."
+      },
+      "url": "https://tussa.gal/gl/node/2298",
+      "from": "2027-01-02T15:30:00+01:00",
+      "until": "2027-01-02T22:00:00+01:00",
+      "lineIds": [21],
+      "stopIds": [479],
+      "city": "santiago",
+      "cities": ["santiago"]
+    },
+    {
       "id": "coruna-peluche-oza-29-diciembre",
       "message": "Peluche perdido busca dueño.",
       "messages": {
