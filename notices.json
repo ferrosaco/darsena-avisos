@@ -13,6 +13,22 @@
   },
   "alerts": [
     {
+      "id": "coruna-san-silvestre-31-diciembre",
+      "message": "Hoy, desde las 15:00, la San Silvestre modifica el recorrido de esta línea.",
+      "messages": {
+        "es": "Hoy, desde las 15:00, la San Silvestre modifica el recorrido de esta línea.",
+        "gl": "Hoxe, desde as 15:00, a San Silvestre modifica o percorrido desta liña.",
+        "en": "Today, from 15:00, the San Silvestre race changes this line's route."
+      },
+      "url": "https://x.com/_Juan53/status/2138304124554719308",
+      "from": "2026-12-31T13:30:00+01:00",
+      "until": "2026-12-31T19:00:00+01:00",
+      "lineIds": [100, 1900, 200, 800, 300, 301, 400, 500, 600, 601, 700, 1100, 1700, 2300, 2301],
+      "stopIds": [],
+      "city": "coruna",
+      "cities": ["coruna"]
+    },
+    {
       "id": "santiago-cabalgata-reis-5-enero",
       "message": "El 5 de enero, la Cabalgata de Reyes provocará desvíos y retrasos en el autobús.",
       "messages": {
@@ -276,14 +292,14 @@
     },
     {
       "id": "vigo-san-silvestre-31-diciembre",
-      "message": "El 31 de diciembre, desde las 11:30, la San Silvestre altera recorridos y paradas en el centro.",
+      "message": "El 31 de diciembre, desde las 09:00, la San Silvestre altera recorridos y paradas en el centro.",
       "messages": {
-        "es": "El 31 de diciembre, desde las 11:30, la San Silvestre altera recorridos y paradas en el centro.",
-        "gl": "O 31 de decembro, desde as 11:30, a San Silvestre altera percorridos e paradas no centro.",
-        "en": "On 31 December, from 11:30, the San Silvestre race changes routes and stops in the centre."
+        "es": "El 31 de diciembre, desde las 09:00, la San Silvestre altera recorridos y paradas en el centro.",
+        "gl": "O 31 de decembro, desde as 09:00, a San Silvestre altera percorridos e paradas no centro.",
+        "en": "On 31 December, from 09:00, the San Silvestre race changes routes and stops in the centre."
       },
-      "url": "https://www.vitrasa.es/avisos",
-      "from": "2026-12-31T10:00:00+01:00",
+      "url": "https://axenda-files.vigo.org/media/4095/166CORTETRAFICOSANSILVESTREVIGO2026_GAL__es.pdf",
+      "from": "2026-12-31T07:30:00+01:00",
       "until": "2026-12-31T15:00:00+01:00",
       "modes": ["bus"],
       "city": "vigo",
