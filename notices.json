@@ -13,6 +13,38 @@
   },
   "alerts": [
     {
+      "id": "vigo-cabalgata-chapela-5-enero",
+      "message": "El 5 de enero, de 18:00 a 20:00, la Cabalgata de Reyes en Chapela desvía esta línea.",
+      "messages": {
+        "es": "El 5 de enero, de 18:00 a 20:00, la Cabalgata de Reyes en Chapela desvía esta línea.",
+        "gl": "O 5 de xaneiro, de 18:00 a 20:00, a Cabalgata de Reis en Chapela desvía esta liña.",
+        "en": "On 5 January, from 18:00 to 20:00, the Three Kings Parade in Chapela diverts this line."
+      },
+      "url": "https://axenda-files.vigo.org/media/4119/002CORTETRAFICOCABALGATACHAPELA_GAL__es.pdf",
+      "from": "2027-01-05T16:30:00+01:00",
+      "until": "2027-01-05T20:00:00+01:00",
+      "lineIds": [10, 11],
+      "stopIds": [],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
+      "id": "vigo-horario-especial-6-enero",
+      "message": "El 6 de enero esta línea tendrá horario especial.",
+      "messages": {
+        "es": "El 6 de enero esta línea tendrá horario especial.",
+        "gl": "O 6 de xaneiro esta liña terá horario especial.",
+        "en": "On 6 January this line will run on a special timetable."
+      },
+      "url": "https://axenda-files.vigo.org/media/4097/169HORARIOSESPECIAIS06-01-2027_GAL__es.pdf",
+      "from": "2027-01-06T00:00:00+01:00",
+      "until": "2027-01-06T23:59:00+01:00",
+      "lineIds": [20, 25, 30, 31, 70, 75, 120, 125, 140],
+      "stopIds": [],
+      "city": "vigo",
+      "cities": ["vigo"]
+    },
+    {
       "id": "coruna-san-silvestre-31-diciembre",
       "message": "Hoy, desde las 15:00, la San Silvestre modifica el recorrido de esta línea.",
       "messages": {
